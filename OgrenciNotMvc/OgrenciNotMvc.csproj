@@ -184,8 +184,6 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
-    <Content Include="Dosyalar1\bootstrap-3.3.7\.gitattributes" />
-    <Content Include="Dosyalar1\bootstrap-3.3.7\.gitignore" />
     <Content Include="Dosyalar1\bootstrap-3.3.7\dist\css\bootstrap-theme.css" />
     <Content Include="Dosyalar1\bootstrap-3.3.7\dist\css\bootstrap-theme.min.css" />
     <Content Include="Dosyalar1\bootstrap-3.3.7\dist\css\bootstrap.css" />
